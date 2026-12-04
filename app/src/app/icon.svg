@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5d47a"/>
+      <stop offset="0.55" stop-color="#e8b03f"/>
+      <stop offset="1" stop-color="#c98f2b"/>
+    </linearGradient>
+    <linearGradient id="sail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#f3e3bd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e8b03f" stop-opacity="0.30"/>
+      <stop offset="0.6" stop-color="#e8b03f" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#e8b03f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1024" height="1024" rx="96" fill="#1a1d29"/>
+
+  <!-- mast + yard -->
+  <rect x="496" y="250" width="30" height="380" fill="#c98f2b"/>
+  <rect x="330" y="268" width="362" height="22" rx="11" fill="#e8b03f"/>
+
+  <!-- square sail with document-line slits -->
+  <path d="M356 300 Q 512 282 668 300 Q 690 420 668 540 Q 512 566 356 540 Q 334 420 356 300 Z" fill="url(#sail)"/>
+  <rect x="392" y="352" width="240" height="14" rx="7" fill="#d9b25e"/>
+  <rect x="392" y="404" width="240" height="14" rx="7" fill="#d9b25e"/>
+  <rect x="392" y="456" width="240" height="14" rx="7" fill="#d9b25e"/>
+
+  <!-- hull: crescent with raised prow and stern -->
+  <path d="M140 618 C 200 756, 360 806, 512 806 C 668 806, 812 748, 884 560 L 846 542 C 790 700, 660 756, 512 756 C 372 756, 228 716, 176 606 Z" fill="url(#hull)"/>
+
+  <!-- dragon head on prow: spiral curl -->
+  <g fill="none" stroke="#e8b03f" stroke-linecap="round">
+    <path d="M872 566 C 908 536, 918 494, 894 466 C 878 448, 850 448, 838 466 C 830 478, 834 494, 848 498" stroke-width="22"/>
+  </g>
+  <circle cx="866" cy="492" r="8" fill="#f5efe1"/>
+
+  <!-- stern curl -->
+  <path d="M140 618 C 112 586, 118 548, 154 536 C 136 556, 138 584, 162 598 Z" fill="#e8b03f"/>
+
+  <!-- shield on hull -->
+  <circle cx="512" cy="716" r="56" fill="#1a1d29" stroke="#f5d47a" stroke-width="9"/>
+  <circle cx="512" cy="716" r="14" fill="#f5d47a"/>
+
+  <!-- wave of embedding-vector dots -->
+  <ellipse cx="512" cy="880" rx="280" ry="80" fill="url(#glow)"/>
+  <g fill="#f5d47a">
+    <g opacity="0.85">
+      <circle cx="288" cy="852" r="7"/><circle cx="330" cy="846" r="7"/><circle cx="372" cy="854" r="7"/><circle cx="414" cy="846" r="7"/><circle cx="456" cy="854" r="7"/><circle cx="498" cy="846" r="7"/><circle cx="540" cy="854" r="7"/><circle cx="582" cy="846" r="7"/><circle cx="624" cy="854" r="7"/><circle cx="666" cy="846" r="7"/><circle cx="708" cy="854" r="7"/>
+    </g>
+    <g opacity="0.55">
+      <circle cx="330" cy="890" r="7"/><circle cx="372" cy="884" r="7"/><circle cx="414" cy="892" r="7"/><circle cx="456" cy="884" r="7"/><circle cx="498" cy="892" r="7"/><circle cx="540" cy="884" r="7"/><circle cx="582" cy="892" r="7"/><circle cx="624" cy="884" r="7"/><circle cx="666" cy="892" r="7"/>
+    </g>
+    <g opacity="0.32">
+      <circle cx="414" cy="928" r="7"/><circle cx="456" cy="922" r="7"/><circle cx="498" cy="930" r="7"/><circle cx="540" cy="922" r="7"/><circle cx="582" cy="930" r="7"/><circle cx="624" cy="922" r="7"/>
+    </g>
+  </g>
+</svg>
